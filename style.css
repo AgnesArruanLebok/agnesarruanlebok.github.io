@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f8cdda;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: white;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px;
+}
+
+/* Text */
+.text {
+  display: flex;
+  flex-direction: column;
+}
+
+.text p {
+  max-width: 400px;
+}
+
+/* Button */
+.btn {
+  margin-top: 20px;
+  background: #d63384;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  display: inline-block;
+  width: fit-content;
+}
+
+.btn:hover {
+  background: #b82b6f;
+}
+
+/* Social */
+.social {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.social a {
+  font-size: 22px;
+  color: #d63384;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 50%;
+  background: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social a:hover {
+  background: #d63384;
+  color: white;
+}
+
+/* Image */
+.image img {
+  width: 250px;
+  border-radius: 30px;
+}
+
+
+
+#gallery {
+  padding: 80px;
+  text-align: center;
+}
+
+/* ini yang bikin judul di tengah */
+#gallery h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #d63384;
+  width: 100%;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* grid gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact */
+#contact {
+  padding: 80px;
+  text-align: center;
+  background: #fff;
+}
+
+.contact-box {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.contact-box p {
+  background: #f8cdda;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive */
+@media(max-width: 768px){
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
